@@ -1,0 +1,31 @@
+{
+  "config": {
+    "seeds": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bootstrap": 1000,
+    "code": "b232fb0b9a0a",
+    "probe": false
+  },
+  "data": "/kaggle/input/datasets/mlg-ulb/creditcardfraud/creditcard.csv",
+  "python": "Python 3.12.3",
+  "timings": {
+    "unit_tests": 13.784738063812256,
+    "chronological_seed42": 293.4495413303375,
+    "chronological_seed1": 172.38698530197144,
+    "chronological_seed2": 368.5421280860901,
+    "chronological_seed3": 407.83777809143066,
+    "chronological_seed4": 177.75609874725342,
+    "development_fit": 87.24003529548645,
+    "development_evaluate": 9.429356336593628,
+    "paper_and_random": 496.19514441490173,
+    "improved": 522.1549441814423,
+    "analysis": 257.1873323917389,
+    "figures": 20.98000478744507
+  },
+  "total_seconds": 2848.5748629570007
+}

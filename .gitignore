@@ -1,0 +1,15 @@
+# The ULB dataset is not redistributed: place creditcard.csv in data/.
+data/
+# Local environments and caches
+.venv/
+.prep/
+__pycache__/
+*.pyc
+.DS_Store
+# Large intermediates and checkpoints from local runs
+*.npy
+*.npz
+!results/improved/seed42/shap.npz
+*.joblib
+*.pt
+*.ubj

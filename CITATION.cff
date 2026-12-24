@@ -1,0 +1,86 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Transforming Banking Security: The Role of Deep Learning in Fraud Detection Systems"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/JannatulShorna12/Transforming-Banking-Security-The-Role-of-Deep-Learning-in-Fraud-Detection-Systems"
+abstract: >-
+  Code, results and figures reproducing the paper "Transforming Banking Security: The Role of
+  Deep Learning in Fraud Detection Systems" (The American Journal of Engineering and Technology,
+  2024). Logistic regression, random forest, GBM, XGBoost and a two-layer LSTM are run on the
+  public ULB credit-card fraud dataset under the paper's protocol (balancing before a random
+  80/20 split), a random split of real transactions and a time-ordered split, for five seeds. The
+  repository recreates the paper's results table and chart, adds an improved detector with
+  validation-only model and threshold selection, and rebuilds every figure from the stored runs.
+keywords:
+  - fraud detection
+  - banking
+  - credit card fraud
+  - machine learning
+  - deep learning
+  - LSTM
+  - XGBoost
+  - SMOTE
+  - class imbalance
+  - reproducibility
+authors:
+  - family-names: Shorna
+    given-names: Jannatul Ferdous
+    affiliation: Florida Atlantic University
+preferred-citation:
+  type: article
+  title: "Transforming Banking Security: The Role of Deep Learning in Fraud Detection Systems"
+  authors:
+    - family-names: Al-Imran
+      given-names: Md
+      affiliation: Trine University
+    - family-names: Ayon
+      given-names: Eftekhar Hossain
+      affiliation: Gannon University
+    - family-names: Islam
+      given-names: Md Rashedul
+      affiliation: Westcliff University
+    - family-names: Mahmud
+      given-names: Fuad
+      affiliation: Gannon University
+    - family-names: Akter
+      given-names: Sharmin
+      affiliation: St. Francis College
+    - family-names: Alam
+      given-names: Md Khorshed
+      affiliation: New Jersey City University
+    - family-names: Hasan
+      given-names: Md Tarek
+      affiliation: New Jersey City University
+    - family-names: Afrin
+      given-names: Sadia
+      affiliation: Gannon University
+    - family-names: Shorna
+      given-names: Jannatul Ferdous
+      affiliation: Florida Atlantic University
+    - family-names: Aziz
+      given-names: Md Munna
+      affiliation: Westcliff University
+  journal: "The American Journal of Engineering and Technology"
+  publisher:
+    name: The USA Journals
+  issn: "2689-0984"
+  volume: 6
+  issue: 11
+  start: 20
+  end: 32
+  year: 2024
+  keywords:
+    - Fraud Detection
+    - Banking
+    - Machine Learning
+    - Deep Learning
+    - Long Short-Term Memory (LSTM)
+    - Credit Card Fraud
+    - Transaction Analysis
+    - Algorithm Comparison
+    - Financial Security
+    - Anomaly Detection
+  doi: "10.37547/tajet/Volume06Issue11-04"
+  url: "https://doi.org/10.37547/tajet/Volume06Issue11-04"

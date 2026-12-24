@@ -1,0 +1,642 @@
+{
+  "winners": [
+    {
+      "scope": "all",
+      "rule": "f1",
+      "model": "XGBoost"
+    },
+    {
+      "scope": "all",
+      "rule": "r847",
+      "model": "Logistic"
+    },
+    {
+      "scope": "all",
+      "rule": "r850",
+      "model": "LSTM_weighted"
+    },
+    {
+      "scope": "all",
+      "rule": "p872",
+      "model": "XGBoost"
+    },
+    {
+      "scope": "all",
+      "rule": "fpr005",
+      "model": "Logistic"
+    },
+    {
+      "scope": "all",
+      "rule": "joint",
+      "model": null
+    },
+    {
+      "scope": "sequence",
+      "rule": "f1",
+      "model": "LSTM_native"
+    },
+    {
+      "scope": "sequence",
+      "rule": "r847",
+      "model": "LSTM_weighted"
+    },
+    {
+      "scope": "sequence",
+      "rule": "r850",
+      "model": "LSTM_weighted"
+    },
+    {
+      "scope": "sequence",
+      "rule": "p872",
+      "model": "LSTM_native"
+    },
+    {
+      "scope": "sequence",
+      "rule": "fpr005",
+      "model": "LSTM"
+    },
+    {
+      "scope": "sequence",
+      "rule": "joint",
+      "model": null
+    }
+  ],
+  "policies": [
+    {
+      "model": "Logistic",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "f1",
+      "threshold": 0.829336725589435,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "r847",
+      "threshold": 0.5211818511334948,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "r850",
+      "threshold": 0.4251015517770086,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "p872",
+      "threshold": 0.9294719374178383,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "fpr005",
+      "threshold": 0.5211818511334948,
+      "strict": false
+    },
+    {
+      "model": "Logistic",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": true
+    },
+    {
+      "model": "RF",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "f1",
+      "threshold": 0.93,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "r847",
+      "threshold": 0.49,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "r850",
+      "threshold": 0.29,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "p872",
+      "threshold": 0.93,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "fpr005",
+      "threshold": 0.89,
+      "strict": false
+    },
+    {
+      "model": "RF",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "f1",
+      "threshold": 0.9881833211989833,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "r847",
+      "threshold": 0.7137311349446896,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "r850",
+      "threshold": 0.3586106381204984,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "p872",
+      "threshold": 0.9843624304394871,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "fpr005",
+      "threshold": 0.9763204487569893,
+      "strict": false
+    },
+    {
+      "model": "GBM",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "f1",
+      "threshold": 0.99558025598526,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "r847",
+      "threshold": 0.20998835563659668,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "r850",
+      "threshold": 0.1166314035654068,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "p872",
+      "threshold": 0.99558025598526,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "fpr005",
+      "threshold": 0.99558025598526,
+      "strict": false
+    },
+    {
+      "model": "XGBoost",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "f1",
+      "threshold": 0.19065962731838226,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "r847",
+      "threshold": 0.0007861561025492847,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "r850",
+      "threshold": 0.00019676076772157103,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "p872",
+      "threshold": 0.19065962731838226,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "fpr005",
+      "threshold": 0.0007861561025492847,
+      "strict": false
+    },
+    {
+      "model": "XGB_all",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "f1",
+      "threshold": 0.3790940046310425,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "r847",
+      "threshold": 0.007624128367751837,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "r850",
+      "threshold": 0.0012020436115562916,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "p872",
+      "threshold": 0.3790940046310425,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "fpr005",
+      "threshold": 0.007624128367751837,
+      "strict": false
+    },
+    {
+      "model": "XGB_weighted",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "f1",
+      "threshold": 0.9911559820175171,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "r847",
+      "threshold": 0.6174250245094299,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "r850",
+      "threshold": 0.2884475588798523,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "p872",
+      "threshold": 0.9995488524436951,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "fpr005",
+      "threshold": 0.6174250245094299,
+      "strict": false
+    },
+    {
+      "model": "LSTM",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "f1",
+      "threshold": 0.9969137907028198,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "r847",
+      "threshold": 0.9205868244171143,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "r850",
+      "threshold": 0.8440462946891785,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "p872",
+      "threshold": 0.9994006156921387,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "fpr005",
+      "threshold": 0.9205868244171143,
+      "strict": false
+    },
+    {
+      "model": "Current",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "f1",
+      "threshold": 0.9766061305999756,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "r847",
+      "threshold": 0.7284486293792725,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "r850",
+      "threshold": 0.6411045789718628,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "p872",
+      "threshold": 0.9987183809280396,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "fpr005",
+      "threshold": 0.7284486293792725,
+      "strict": false
+    },
+    {
+      "model": "LSTM_under",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "f1",
+      "threshold": 0.9985650181770325,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "r847",
+      "threshold": 0.9622249603271484,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "r850",
+      "threshold": 0.9058125615119934,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "p872",
+      "threshold": 0.9999884366989136,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "fpr005",
+      "threshold": 0.9622249603271484,
+      "strict": false
+    },
+    {
+      "model": "LSTM_weighted",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "f1",
+      "threshold": 0.9986515641212463,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "r847",
+      "threshold": 0.023035960271954536,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "r850",
+      "threshold": 0.0023316892329603434,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "p872",
+      "threshold": 0.9986515641212463,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "fpr005",
+      "threshold": 0.6034454703330994,
+      "strict": false
+    },
+    {
+      "model": "LSTM_native",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "raw",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "calibrated",
+      "threshold": 0.5,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "f1",
+      "threshold": 0.9999977350234985,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "r847",
+      "threshold": 0.9360435605049133,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "r850",
+      "threshold": 0.7786470055580139,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "p872",
+      "threshold": 0.999969482421875,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "fpr005",
+      "threshold": 0.9360435605049133,
+      "strict": false
+    },
+    {
+      "model": "Current_native",
+      "rule": "joint",
+      "threshold": null,
+      "strict": false
+    }
+  ]
+}

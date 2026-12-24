@@ -1,0 +1,5 @@
+{
+  "torch": "2.9.1+cpu",
+  "cuda_build": null,
+  "device": "cpu"
+}

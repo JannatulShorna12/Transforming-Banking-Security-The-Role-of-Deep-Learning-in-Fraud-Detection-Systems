@@ -1,0 +1,39 @@
+{
+  "seed": 1,
+  "fit": [
+    0,
+    170882
+  ],
+  "validation": [
+    170882,
+    227845
+  ],
+  "test": [
+    227845,
+    284807
+  ],
+  "fit_frauds": 360,
+  "validation_frauds": 57,
+  "test_frauds": 75,
+  "selected": "XGBoost_raw",
+  "validation_ap": {
+    "Logistic_raw": 0.7569502797766842,
+    "XGBoost_raw": 0.794989996639287,
+    "Blend": 0.7924683590790321
+  },
+  "logistic": {
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "xgboost": {
+    "max_depth": 5,
+    "scale_pos_weight": "full",
+    "trees": 775
+  },
+  "thresholds": {
+    "Logistic_raw": 0.9999949023637505,
+    "XGBoost_raw": 0.9607192873954773,
+    "Blend": 0.9803571063721168
+  },
+  "seconds": 84.19446852800002
+}

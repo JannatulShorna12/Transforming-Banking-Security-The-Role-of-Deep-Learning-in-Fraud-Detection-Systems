@@ -1,0 +1,9 @@
+{
+  "fit": 170882,
+  "cal_end": 199362,
+  "validation_end": 227845,
+  "fit_positive": 360,
+  "calibration_positive": 24,
+  "validation_positive": 33,
+  "seed": 42
+}
